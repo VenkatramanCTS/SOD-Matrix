@@ -1,0 +1,12 @@
+PFCG: Role maintenance
+SU01: User maintenance
+FK01: Create vendor
+F-53: Post outgoing payment
+F110: Payment run
+ME21N: Create purchase order
+MIRO: Invoice verification
+FB50: Post GL journal
+FB60: Vendor invoice posting
+F-28: Incoming payment
+F-32: Clear customer items
+MIGO: Goods receipt / post goods movement

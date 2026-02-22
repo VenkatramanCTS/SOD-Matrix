@@ -1,0 +1,5 @@
+User,Roles,Transactions,Conflicts
+ALICE,FIN_AP,F-53;F110;FB60,
+BOB,FIN_AR,F-28;F-32,
+CAROL,PROC,ME21N;MIGO,
+DAVE,ADMIN,PFCG;SU01,R1:PFCG/SU01:Role maintenance vs User maintenance
