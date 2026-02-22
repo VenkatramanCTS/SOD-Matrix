@@ -1,0 +1,6 @@
+RuleID,TxA,TxB,Description
+R1,PFCG,SU01,Role maintenance vs User maintenance
+R2,FK01,F-53,Create vendor vs Post outgoing payment
+R3,ME21N,MIRO,Create PO vs Invoice verification
+R4,FB50,F-53,Create/Post journal vs Post outgoing payment
+R5,FB60,F-28,Post vendor invoice vs Post incoming payment

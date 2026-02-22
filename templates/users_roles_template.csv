@@ -1,0 +1,5 @@
+User,Role,RoleDescription,Transactions
+ALICE,FIN_AP,Finance - Accounts Payable,"FB60;F-53;F110"
+BOB,FIN_AR,Finance - Accounts Receivable,"F-28;F-32"
+CAROL,PROC,Procurement Team,"ME21N;MIGO"
+DAVE,ADMIN,Security Administrators,"PFCG;SU01"
